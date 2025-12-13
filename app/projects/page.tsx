@@ -56,8 +56,8 @@ export default function ProjectsPage() {
 useEffect(() => {
   async function fetchProjects() {
     setIsLoading(true);
-    // const apiBaseUrl = process.env.NEXT_PUBLIC_API_BASE_URL; // <--- BORRA ESTO
-const apiBaseUrl = 'https://back.leonardotrejos.cerebria.co/api/v1'; // <--- PON ESTO DIRECTO (Pruébalo así, con /api al final)
+    const apiBaseUrl = process.env.NEXT_PUBLIC_API_BASE_URL;
+
     if (!apiBaseUrl) {
       setError('La URL de la API no está configurada.');
       setIsLoading(false);
