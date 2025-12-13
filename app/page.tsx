@@ -95,6 +95,10 @@ export default function Home() {
               className="space-y-4"
             >
               <h1 className="text-4xl sm:text-4xl md:text-5xl lg:text-7xl font-extrabold text-foreground">
+                <span className="bg-destructive bg-clip-text text-transparent">
+                  Por el momento no estan habilitados los proyectos, tuve problemas con la vulnerabilidad que hubo con nextjs
+                </span>
+                <br></br> <br></br>
                 <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
                   Full-Stack Developer
                 </span>
